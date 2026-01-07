@@ -136,7 +136,7 @@ This project is open source and available under the MIT License.
 ## 👤 Author
 
 Dr. Khurram Guzlar
-- GitHub: [@yourusername](https://github.com/khurramier)
+- GitHub: [@khurramier](https://github.com/khurramier)
 - DataCamp: https://www.datacamp.com/portfolio/oec5tek3w 
 
 ## 🙏 Acknowledgments
